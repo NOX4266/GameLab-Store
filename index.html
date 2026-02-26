@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GameLab - Gaming Laptop Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cuilanPLP.css">
+</head>
+<body>
+
+    <header id="home">
+        <div class="logo">GameLab</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#products">Laptops</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#support">Support</a></li>
+                <li>
+                    <a href="#" id="cart-btn">🛒 Cart: <span id="cart-count">0</span></a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <h1>Gaming were not just a diversion, Gaming could make you feel.</h1>
+        <p>High-performance gaming laptops built for Gamers</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section class="products" id="products">
+        <h2>Featured Gaming Laptops</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="laptop1.jpg" alt="Laptop 1">
+                <h3>Lenovo Legion 7i RTX 5060</h3>
+                <p class="price">₱143,500</p>
+                <button class="btn add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="laptop2.jpg" alt="Laptop 2">
+                <h3>Asus ROG Strix G16 RTX 5060</h3>
+                <p class="price">₱129,999</p>
+                <button class="btn add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="laptop3.jpg" alt="Laptop 3">
+                <h3>Omen 16 League of Legends RTX 5070</h3>
+                <p class="price">₱159,300</p>
+                <button class="btn add-to-cart">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="laptop4.jpg" alt="Laptop 4">
+                <h3>Titan 18 HX Dragon Edition RTX 5090</h3>
+                <p class="price">₱239,599</p>
+                <button class="btn add-to-cart">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="testimonials" id="reviews">
+        <h2>Gamers Review</h2>
+        <div class="testimonial-box">
+            <p>"Runs every AAA game smoothly like Solitaire! Best investment for competitive gaming."</p>
+            <strong>- KendrickLmao</strong>
+        </div>
+    </section>
+
+    <footer id="support">
+        <p>Contact: support@gamelab.com | 09020250567</p>
+        <div class="support">
+            <p>🎮 Facebook | 📸 Instagram | 🐦 Twitter</p>
+        </div>
+        <p>
+            <a href="#">Terms & Conditions</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+        <p>&copy; 2026 GameLab. All Rights Reserved.</p>
+    </footer>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <span class="close-cart" id="close-cart">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items">
+                <p>No items in cart.</p>
+            </div>
+            <button class="checkout-btn" id="purchase-btn">Purchase</button>
+        </div>
+    </div>
+
+    <script src="cuilanPLP.js"></script>
+
+</body>
+</html>
